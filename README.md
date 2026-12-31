@@ -2,7 +2,7 @@
 
 An interactive Power BI report showing how the number of NDIS participants with Supported Independent Living (SIL) funding has changed across Australia, by state and service district, from March 2019 to September 2026.
 
-![Dashboard screenshot](dashboard.png)
+![Dashboard screenshot](capture.png)
 
 ## Key findings
 
